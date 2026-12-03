@@ -1,0 +1,1 @@
+{"rule":{"id":"0","description":"Normal HTTP check","level":0},"agent":{"id":"002","name":"soc-ubuntu-web"},"data":{"srcip":"10.0.2.6"}}

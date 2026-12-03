@@ -1,0 +1,63 @@
+{
+  "record_type": "scenario_execution_metadata",
+  "provenance": "Derived from screenshots captured September 19, 2026; not Wazuh alert exports.",
+  "scenarios": [
+    {
+      "scenario": "SC-01",
+      "evidence": [
+        "SC-01_network_and_service_scan.png"
+      ],
+      "tool": "Nmap 7.95",
+      "source": "Kali lab VM",
+      "target": "10.0.2.5",
+      "subnet": "10.0.2.0/24",
+      "observed_active_hosts": 5,
+      "observed_open_tcp_ports": [
+        22,
+        80
+      ],
+      "reported_output_files": [
+        "W4-SCENARIO-01.txt",
+        "W4-SCENARIO-01-services.txt"
+      ],
+      "wazuh_alert_verified": false
+    },
+    {
+      "scenario": "SC-02",
+      "evidence": [
+        "SC-02_http_and_nikto.png"
+      ],
+      "tool": "Nikto 2.5.0",
+      "target": "10.0.2.5",
+      "http_status": 200,
+      "scan_requests": 8102,
+      "scan_errors": 0,
+      "reported_findings_count": 4,
+      "reported_output_files": [
+        "W4-SCENARIO-02.txt"
+      ],
+      "wazuh_alert_verified": false
+    },
+    {
+      "scenario": "SC-03",
+      "evidence": [
+        "SC-03_ubuntu_auth_log.png"
+      ],
+      "observed_failed_password_count": 3,
+      "source_events": "../../data/endpoint_events/ssh_failed_password_2026-09-19.json",
+      "wazuh_alert_verified": false
+    },
+    {
+      "scenario": "SC-04",
+      "evidence": [
+        "SC-04_windows_spooler_restart.png",
+        "windows_system_events.png"
+      ],
+      "service": "Spooler",
+      "before": "Running",
+      "after": "Running",
+      "matching_windows_event_verified": false,
+      "wazuh_alert_verified": false
+    }
+  ]
+}
