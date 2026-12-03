@@ -1,0 +1,1 @@
+{"rule":{"id":"5760","description":"sshd: authentication failed","level":5},"agent":{"id":"002","name":"soc-ubuntu-web"},"data":{"srcip":"10.0.2.6"}}

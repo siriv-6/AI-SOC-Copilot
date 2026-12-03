@@ -1,0 +1,1 @@
+{"rule":{"id":"2502","description":"password failure","level":10},"agent":{"id":"002","name":"soc-ubuntu-web"},"data":{"srcip":"10.0.2.6"}}
