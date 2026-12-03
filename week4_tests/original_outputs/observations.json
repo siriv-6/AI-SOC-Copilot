@@ -1,0 +1,36 @@
+{
+  "provenance": "Derived from recovered original scanner output; not Wazuh alert JSON.",
+  "records": [
+    {
+      "test_id": "W4-SCENARIO-01",
+      "hosts_up": 5,
+      "addresses_scanned": 256,
+      "elapsed_seconds": 2.03,
+      "file": "W4-SCENARIO-01.txt",
+      "source_sha256": "a9516ccece4f8eae3149f57560075d2b2d03d5e44fcfc3cc68f30ee4213c47ea",
+      "wazuh_alert_status": "not established by scanner output"
+    },
+    {
+      "test_id": "W4-SCENARIO-01",
+      "target": "10.0.2.5",
+      "open_tcp_ports": [
+        22,
+        80
+      ],
+      "closed_tcp_ports": 998,
+      "elapsed_seconds": 6.73,
+      "file": "W4-SCENARIO-01-services.txt",
+      "source_sha256": "ab40fc91ca30ff46ec57595b0406164278e978e410bf8e1c2a1a927799a45caf",
+      "wazuh_alert_status": "not established by scanner output"
+    },
+    {
+      "test_id": "W4-SCENARIO-02",
+      "target": "10.0.2.5",
+      "target_port": 80,
+      "reported_items": 4,
+      "file": "W4-SCENARIO-02.txt",
+      "source_sha256": "748e6ae147a73fbcd39e293453e13deb168bdf0aa4ac16541304ad17b05400d9",
+      "wazuh_alert_status": "not established by scanner output"
+    }
+  ]
+}

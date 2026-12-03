@@ -1,0 +1,16 @@
+# Nmap 7.95 scan initiated Wed Sep  2 13:29:40 2026 as: /usr/lib/nmap/nmap -sV -O -oN test-002-service-scan.txt 192.168.10.10
+Nmap scan report for 192.168.10.10
+Host is up (0.0015s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+MAC Address: [REDACTED] (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Sep  2 13:29:56 2026 -- 1 IP address (1 host up) scanned in 16.30 seconds
