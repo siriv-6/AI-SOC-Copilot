@@ -1,0 +1,94 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.09.19",
+  "_id": "iKmtuKABNNpoznFcgdT0",
+  "_score": null,
+  "_source": {
+    "predecoder": {
+      "hostname": "soc-ubuntu-web",
+      "program_name": "sshd",
+      "timestamp": "Sep 19 07:59:28"
+    },
+    "input": {
+      "type": "log"
+    },
+    "agent": {
+      "ip": "10.0.2.5",
+      "name": "soc-ubuntu-web",
+      "id": "003"
+    },
+    "manager": {
+      "name": "SOC-Ubuntu-SIEM"
+    },
+    "data": {
+      "srcip": "10.0.2.6",
+      "dstuser": "soc-test",
+      "srcport": "39008"
+    },
+    "rule": {
+      "mail": false,
+      "level": 5,
+      "hipaa": [
+        "164.312.b"
+      ],
+      "pci_dss": [
+        "10.2.4",
+        "10.2.5"
+      ],
+      "tsc": [
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ],
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "nist_800_53": [
+        "AU.14",
+        "AC.7"
+      ],
+      "gdpr": [
+        "IV_35.7.d",
+        "IV_32.2"
+      ],
+      "firedtimes": 1,
+      "mitre": {
+        "technique": [
+          "Password Guessing",
+          "SSH"
+        ],
+        "id": [
+          "T1110.001",
+          "T1021.004"
+        ],
+        "tactic": [
+          "Credential Access",
+          "Lateral Movement"
+        ]
+      },
+      "id": "5760",
+      "gpg13": [
+        "7.1"
+      ]
+    },
+    "location": "journald",
+    "decoder": {
+      "parent": "sshd",
+      "name": "sshd"
+    },
+    "id": "1789804770.53592",
+    "full_log": "Sep 19 07:59:28 soc-ubuntu-web sshd[2300]: Failed password for soc-test from 10.0.2.6 port 39008 ssh2",
+    "timestamp": "2026-09-19T07:59:30.782+0000"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-09-19T07:59:30.782Z"
+    ]
+  },
+  "sort": [
+    1789804770782
+  ]
+}
