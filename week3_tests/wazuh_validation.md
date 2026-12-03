@@ -85,4 +85,4 @@ Context events from the same session: account creation (rules 5902, 5901, 5904, 
 ## Notes
 
 - Alerts from `soc-ubuntu-web` show agent IP `10.0.3.15`, while the lab network is 192.168.10.0/24. Confirm which interface the agent registered with.
-- Wazuh is host-based. TEST-001, 002 and 003 are network-level activities, so the NO results are expected for this setup, not a failure of the agent. Enabling Apache log collection (TEST-003) or integrating Suricata (TEST-001/002) would let these be detected.
+- Wazuh is host-based. TEST-001, 002 and 003 are network-level activities, so the NO results are expected for this setup, not a failure of the agent. 
