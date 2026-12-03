@@ -1,0 +1,36 @@
+{
+  "source": "Historical user-provided screenshots; manually transcribed observations, not Wazuh alert records",
+  "ubuntu_agent": {
+    "date": "2026-09-17",
+    "version": "4.14.7",
+    "local_service": "running",
+    "enabled": true,
+    "manager_ping": {
+      "sent": 4,
+      "received": 4,
+      "loss_percent": 0
+    },
+    "manager_tcp_port": 1514,
+    "tcp_connection_test": "succeeded",
+    "agent_log_reconnection_attempts_observed": true,
+    "manager_registration": "unverified",
+    "alert_delivery": "unverified"
+  },
+  "windows_agent": {
+    "service": "WazuhSvc",
+    "local_service": "running",
+    "manager_registration": "unverified"
+  },
+  "week3_test_002": {
+    "date": "2026-09-02",
+    "local_time": "13:29",
+    "timezone": "EDT",
+    "source_output_filename": "test-002-service-scan.txt",
+    "open_tcp_ports": [
+      22
+    ],
+    "closed_tcp_ports_reported": 999,
+    "scanner_os_family": "Linux",
+    "wazuh_alert": "not supplied"
+  }
+}
